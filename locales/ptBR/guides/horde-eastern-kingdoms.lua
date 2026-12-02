@@ -13,7 +13,7 @@ return {
 	["Every flight path you learn is a walk you never make again, and the tour skips the ones you already have."] = "Cada rota de voo que você aprende é uma caminhada que você nunca mais faz, e o passeio pula as que você já tem.",
 
 	-- Step 1: Undercity
-	-- {zone:1420} Tirisfal Glades · {zone:1454} Orgrimmar · {object:3202} Grom'gol
+	-- {zone:1420} Tirisfal Glades · {zone:1454} Orgrimmar · {object:3202} Grom'gol (no name in this language: may be words)
 	["The Forsaken capital under the ruins of Lordaeron, in {zone:1420}. The zeppelins to {zone:1454} and {object:3202} leave from the tower outside the ruins."] = "A capital dos Renegados sob as ruínas de Lordaeron, em {zone:1420}. Os zepelins para {zone:1454} e {object:3202} partem da torre fora das ruínas.",
 
 	-- Step 2: The Sepulcher
@@ -29,8 +29,8 @@ return {
 	["The Horde town in the east of the {zone:1417} (levels 30-40)."] = "A cidade da Horda no leste de {zone:1417} (níveis 30-40).",
 
 	-- Step 5: Grom'gol
-	-- {zone:1434} Stranglethorn Vale · {area:1497} Undercity · {zone:1454} Orgrimmar
-	["The Horde base camp in the north of {zone:1434} (levels 30-45), where the zeppelins from {area:1497} and {zone:1454} land."] = "O acampamento-base da Horda no norte de {zone:1434} (níveis 30-45), onde chegam os zepelins de {area:1497} e {zone:1454}.",
+	-- {zone:1434} Stranglethorn Vale · {zone:1458} Undercity · {zone:1454} Orgrimmar
+	["The Horde base camp in the north of {zone:1434} (levels 30-45), where the zeppelins from {zone:1458} and {zone:1454} land."] = "O acampamento-base da Horda no norte de {zone:1434} (níveis 30-45), onde chegam os zepelins de {zone:1458} e {zone:1454}.",
 
 	-- Step 6: Booty Bay
 	-- {zone:1434} Stranglethorn Vale · {area:392} Ratchet
@@ -53,8 +53,8 @@ return {
 	["The Thorium Brotherhood's camp on the north-west rim of the {zone:1427} (levels 43-50). The trail into the Gorge starts in the {zone:1418}, a short way from {area:340}."] = "O acampamento da Irmandade do Tório na borda noroeste de {zone:1427} (níveis 43-50). A trilha para o Desfiladeiro começa em {zone:1418}, a pouca distância de {area:340}.",
 
 	-- Step 11: Flame Crest
-	-- {zone:1428} Burning Steppes · {zone:1427} Searing Gorge
-	["The Horde camp in the north of the {zone:1428} (levels 50-58). From the {zone:1427} the way through Blackrock Mountain comes out in the Steppes."] = "O acampamento da Horda no norte de {zone:1428} (níveis 50-58). De {zone:1427}, o caminho pela Montanha Rocha Negra sai nas Estepes.",
+	-- {zone:1428} Burning Steppes · {zone:1427} Searing Gorge · {area:254} Blackrock Mountain
+	["The Horde camp in the north of the {zone:1428} (levels 50-58). From the {zone:1427} the way through {area:254} comes out in the Steppes."] = "O acampamento da Horda no norte de {zone:1428} (níveis 50-58). De {zone:1427}, o caminho pela {area:254} sai nas Estepes.",
 
 	-- Step 12: Revantusk Village
 	-- {zone:1425} Hinterlands · {zone:1424} Hillsbrad Foothills

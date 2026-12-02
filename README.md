@@ -38,9 +38,24 @@ an Undead character, for example, can begin with the Eastern Kingdoms guide.
 The last step of each points to the other continent's guide.
 
 **Import strings:** the addon's page on polestar.guide also offers each guide
-as an import string for Polestar's Import page (`/polestar import`), and
-every one imports on its own. With the addon installed you don't need them:
-Polestar refuses a string for a guide the addon already has.
+as an import string for Polestar's **Import a guide** (`/polestar import`),
+and every one imports on its own. With the addon installed you don't need
+them: Polestar refuses a string for a guide the addon already has. An
+imported guide reads in English; the translations come with the addon.
+
+## Languages
+
+The guides read in every language Polestar speaks: English, German, Spanish
+(Spain and Latin America), French, Brazilian Portuguese, Russian, Korean and
+Chinese (simplified and traditional). Polestar loads a language's texts
+(`locales/<language>/`) only on a client in that language, and a text
+without a translation shows in English. Names of places, NPCs and factions
+are always the game's own.
+
+The Brazilian Portuguese texts are by soulrocha. The other languages were
+translated with AI help for version 1.1.0 and have not been checked by
+native speakers yet: if a line reads wrong in your language, say so on the
+addon's page or in an issue on GitHub, with the line and how it should read.
 
 ## WoW Forever's new flight paths
 
@@ -75,7 +90,7 @@ files list but which have no flight master in the world yet.
   `Interface/AddOns/PolestarPack_flight-path-collector` exists.
 
 Restart the game the first time (a `/reload` does not load a new addon).
-**Options > Community guides** (`/polestar packs`) turns the addon on or off.
+**Settings > Community guides** (`/polestar packs`) turns the addon on or off.
 
 ## Problems and ideas
 
@@ -95,6 +110,12 @@ LuaJIT, its `forge` built and its reference data built), from this folder:
 - `polestar playtest`: plays every guide to the end.
 - `polestar install --pack . --dest <AddOns folder>`: copies it into the game.
 - `forge release pack`: writes the release zip to `dist/`.
+
+The translations are in `locales/<language>/`: one file per guide plus
+`_pack.lua` for the addon's name and folder (Polestar's docs/TRANSLATING.md,
+"Guide texts"). After a guide's texts change, `forge i18n guides sync` adds
+the new lines to every language's files and `forge i18n guides check`
+checks them; a line left `""` shows in English.
 
 With Polestar 0.4.0's reference data, `forge guide lint` gives no errors and
 no warnings (older data lacks WoW Forever's four flight points and warns once

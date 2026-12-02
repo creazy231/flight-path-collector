@@ -37,8 +37,8 @@ return {
 	["The dwarven town in the west of {zone:1432} (levels 10-20), east of {zone:1426}."] = "A cidade dos anões no oeste de {zone:1432} (níveis 10-20), a leste de {zone:1426}.",
 
 	-- Step 7: Menethil Harbor
-	-- {zone:1437} Wetlands · {zone:1432} Loch Modan · {object:1668} Dun Algaz · {area:271} Southshore · {area:442} Auberdine
-	["The port on the west coast of the {zone:1437} (levels 20-30), north of {zone:1432} through {object:1668}. Its boats sail to Theramore, {area:271} and {area:442}."] = "O porto na costa oeste de {zone:1437} (níveis 20-30), ao norte de {zone:1432}, passando por {object:1668}. Seus barcos seguem para Theramore, {area:271} e {area:442}.",
+	-- {zone:1437} Wetlands · {zone:1432} Loch Modan · {area:836} Dun Algaz · {area:271} Southshore · {area:442} Auberdine
+	["The port on the west coast of the {zone:1437} (levels 20-30), north of {zone:1432} through {area:836}. Its boats sail to Theramore, {area:271} and {area:442}."] = "O porto na costa oeste de {zone:1437} (níveis 20-30), ao norte de {zone:1432}, passando por {area:836}. Seus barcos seguem para Theramore, {area:271} e {area:442}.",
 
 	-- Step 8: Southshore
 	-- {zone:1424} Hillsbrad Foothills · {area:150} Menethil Harbor

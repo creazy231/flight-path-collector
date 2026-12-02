@@ -79,8 +79,8 @@ return {
 	["The goblin town in {zone:1452} (levels 55-60). Take the {zone:1452} exit of the {area:1769} tunnels and follow the road east."] = "A cidade goblin em {zone:1452} (níveis 55-60). Pegue a saída para {zone:1452} dos túneis de {area:1769} e siga a estrada para leste.",
 
 	-- Step 17: Tainted Foothills
-	-- {zone:2482} Mount Hyjal · {zone:1452} Winterspring · {npc:260626} Bluebell
-	["{zone:2482} is WoW Forever's own zone (levels 54-60), entered from the south of {zone:1452} through Darkwhisper Gorge. The step ticks itself when {npc:260626}'s flight map opens (with a Polestar older than 0.4, tick it off yourself)."] = "{zone:2482} é uma zona própria do WoW Forever (níveis 54-60), alcançada pelo sul de {zone:1452}, pelo Desfiladeiro Sussurro Negro. A etapa se marca sozinha quando o mapa de voo de {npc:260626} abre (com um Polestar anterior à 0.4, marque você mesmo).",
+	-- {zone:2482} Mount Hyjal · {zone:1452} Winterspring · {area:2256} Darkwhisper Gorge · {npc:260626} Bluebell
+	["{zone:2482} is WoW Forever's own zone (levels 54-60), entered from the south of {zone:1452} through {area:2256}. The step ticks itself when {npc:260626}'s flight map opens (with a Polestar older than 0.4, tick it off yourself)."] = "{zone:2482} é uma zona própria do WoW Forever (níveis 54-60), alcançada pelo sul de {zone:1452}, pela {area:2256}. A etapa se marca sozinha quando o mapa de voo de {npc:260626} abre (com um Polestar anterior à 0.4, marque você mesmo).",
 
 	-- Step 18: Summit of Eternity
 	-- {zone:2482} Mount Hyjal · {area:16853} Tainted Foothills · {npc:41861} Fayran Elthas · {zone:1414} Kalimdor

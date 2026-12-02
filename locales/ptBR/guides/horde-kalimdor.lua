@@ -45,8 +45,8 @@ return {
 	["The Horde post in eastern {zone:1440}, north of the {zone:1413}."] = "O posto da Horda no leste de {zone:1440}, ao norte de {zone:1413}.",
 
 	-- Step 9: Freewind Post
-	-- {zone:1441} Thousand Needles · {object:19844} The Great Lift · {zone:1413} Barrens
-	["The tauren post on the mesas in the middle of {zone:1441} (levels 25-35). {object:19844} in the south of the {zone:1413} takes you down into the canyon."] = "O posto dos taurens nos planaltos no meio de {zone:1441} (níveis 25-35). {object:19844}, no sul de {zone:1413}, leva você para dentro do cânion.",
+	-- {zone:1441} Thousand Needles · {area:485} The Great Lift · {zone:1413} Barrens
+	["The tauren post on the mesas in the middle of {zone:1441} (levels 25-35). {area:485} in the south of the {zone:1413} takes you down into the canyon."] = "O posto dos taurens nos planaltos no meio de {zone:1441} (níveis 25-35). {area:485}, no sul de {zone:1413}, leva você para dentro do cânion.",
 
 	-- Step 10: Camp Mojache
 	-- {zone:1444} Feralas · {zone:1441} Thousand Needles
@@ -89,8 +89,8 @@ return {
 	["The goblin town in {zone:1452} (levels 55-60). Take the {zone:1452} exit of the {area:1769} tunnels and follow the road east."] = "A cidade goblin em {zone:1452} (níveis 55-60). Pegue a saída para {zone:1452} dos túneis de {area:1769} e siga a estrada para leste.",
 
 	-- Step 20: Tainted Foothills
-	-- {zone:2482} Mount Hyjal · {zone:1452} Winterspring · {npc:260626} Bluebell
-	["{zone:2482} is WoW Forever's own zone (levels 54-60), entered from the south of {zone:1452} through Darkwhisper Gorge. The step ticks itself when {npc:260626}'s flight map opens (with a Polestar older than 0.4, tick it off yourself)."] = "{zone:2482} é uma zona própria do WoW Forever (níveis 54-60), alcançada pelo sul de {zone:1452}, pelo Desfiladeiro Sussurro Negro. A etapa se marca sozinha quando o mapa de voo de {npc:260626} abre (com um Polestar anterior à 0.4, marque você mesmo).",
+	-- {zone:2482} Mount Hyjal · {zone:1452} Winterspring · {area:2256} Darkwhisper Gorge · {npc:260626} Bluebell
+	["{zone:2482} is WoW Forever's own zone (levels 54-60), entered from the south of {zone:1452} through {area:2256}. The step ticks itself when {npc:260626}'s flight map opens (with a Polestar older than 0.4, tick it off yourself)."] = "{zone:2482} é uma zona própria do WoW Forever (níveis 54-60), alcançada pelo sul de {zone:1452}, pela {area:2256}. A etapa se marca sozinha quando o mapa de voo de {npc:260626} abre (com um Polestar anterior à 0.4, marque você mesmo).",
 
 	-- Step 21: Summit of Eternity
 	-- {zone:2482} Mount Hyjal · {area:16853} Tainted Foothills · {npc:41861} Fayran Elthas · {zone:1414} Kalimdor
